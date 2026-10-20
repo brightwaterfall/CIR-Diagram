@@ -33,6 +33,8 @@ def _write_png(svg_path: Path, png_path: Path) -> bool:
     try:
         from reportlab.graphics import renderPM
         from svglib.svglib import svg2rlg
+import utils.transport
+import utils.session
     except ImportError:
         return False
     try:
